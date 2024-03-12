@@ -13,4 +13,4 @@
 
 5. O produto precisa ter uma grande base de dados(exercícios) para ser eficiente e não pode haver falhas como classificar exercícios em matérias não correspondentes.
 
-6. Caso o sistema não funcione não haverá melhora no estudo e uma grande perda de usuários, caso o sistema não tenha exercícios o suficiente para o usuário isso ira gerar indignação.
+6. Os principais riscos incluem atrasos no desenvolvimento devido a complexidades técnicas, falta de adesão dos usuários devido a uma curva de aprendizado íngreme ou falta de recursos desejáveis. Além disso, riscos relacionados à segurança dos dados e à manutenção contínua do aplicativo também precisam ser considerados.
