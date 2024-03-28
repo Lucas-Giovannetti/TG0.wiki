@@ -21,3 +21,29 @@ Casos de Uso
 Identificamos que em nosso sistema será necessário alguém para gerenciar os exercício (cadastro e remoção) para que o usuário, que é o estudante possa criar seu plano de estudo ou estudar com exercícios avulsos encontrados dentro do sistema, para qualquer interação com o sistema é necessário logar.
 
 ![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/46c60b76-8678-4d4a-9963-14c63d64f5fa)
+
+#TG2
+
+Especificação de Caso de Uso
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/69506ede-fef2-4048-bf83-548eea5e897d)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/04e5a254-241e-4047-a947-6fdb2b0f86ef)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/3b7d4a21-d970-47c6-a27c-164b27409ac4)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/b1bfd481-d840-4860-8a57-04744352c6a3)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/6fac5200-f592-4f01-a052-cbfbc439fd41)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/154c56f1-0ee8-4e45-a8b7-8130041e6be3)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/bac3313b-de94-4618-88c1-bd4a8b265117)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/796bc7b9-e223-4163-9db7-cba2bc8b3c36)
+
+
+
+
+
+
