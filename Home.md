@@ -42,6 +42,13 @@ Especificação de Caso de Uso
 
 ![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/796bc7b9-e223-4163-9db7-cba2bc8b3c36)
 
+#TG3
+
+Diagrama de Classe
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/5abd9a64-7efd-46b3-a9f2-f03974df1621)
+
+
 
 
 
