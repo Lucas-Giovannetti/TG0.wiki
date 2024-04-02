@@ -21,8 +21,9 @@ Casos de Uso
 Identificamos que em nosso sistema será necessário alguém para gerenciar os exercício (cadastro e remoção) para que o usuário, que é o estudante possa criar seu plano de estudo ou estudar com exercícios avulsos encontrados dentro do sistema, para qualquer interação com o sistema é necessário logar.
 
 ![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/46c60b76-8678-4d4a-9963-14c63d64f5fa)
+***
 
-#TG2
+# TG2
 
 Especificação de Caso de Uso
 
@@ -41,8 +42,9 @@ Especificação de Caso de Uso
 ![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/bac3313b-de94-4618-88c1-bd4a8b265117)
 
 ![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/796bc7b9-e223-4163-9db7-cba2bc8b3c36)
+***
 
-#TG3
+# TG3
 
 Diagrama de Classe
 
