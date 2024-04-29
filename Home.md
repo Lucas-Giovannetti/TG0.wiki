@@ -1,7 +1,8 @@
 # TG0 
-* Erik Yutaka Takara - 10427684 
-* Lucas Giovannetti Motta Horn - 32453655
-* Thiago de Oliveira Silva - 10427342
+* Erik Yutaka Takara              - 10427684 
+* Lucas Giovannetti Motta Horn    - 10374691    
+* Thiago de Oliveira Silva        - 10427342
+* Pedro Henrique Mariano da Silva - 10416653
 
 1. Reparamos que o mercado possui a falta de um sistema de auxilio aos alunos que possibilite maior facilidade e praticidade na hora de estudar e resolver exercícios.
 
@@ -48,10 +49,7 @@ Especificação de Caso de Uso
 
 Diagrama de Classe
 
-![image](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/5abd9a64-7efd-46b3-a9f2-f03974df1621)
-
-
-
+![Sem título](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/8866fdca-6797-4b0b-a36f-974d19708e2c)
 
 
 
