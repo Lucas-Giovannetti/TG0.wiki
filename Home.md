@@ -50,6 +50,7 @@ Especificação de Caso de Uso
 Diagrama de Classe
 
 ![Sem título](https://github.com/Lucas-Giovannetti/TG0/assets/162754589/8866fdca-6797-4b0b-a36f-974d19708e2c)
+***
 
 # TG4
 
