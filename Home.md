@@ -56,7 +56,7 @@ Diagrama de Classe
 
 Diagrama de Sequência
 
-![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/78de1968-7f88-4fbb-becd-13f8099c5cf6)
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/e2fb3b7b-130c-48de-8d7c-0bbaa171ec45)
 
 
 
