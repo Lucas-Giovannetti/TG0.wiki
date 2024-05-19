@@ -58,6 +58,11 @@ Diagrama de Sequência
 
 ![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/e2fb3b7b-130c-48de-8d7c-0bbaa171ec45)
 
+# TG5
+
+Diagrama de Sequência Detalhado(Projeto)
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/d5e4281e-c3e0-4457-ac85-eb84e04f9a5f)
 
 
 
