@@ -62,7 +62,7 @@ Diagrama de Sequência
 
 Diagrama de Sequência Detalhado(Projeto)
 
-![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/d5e4281e-c3e0-4457-ac85-eb84e04f9a5f)
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/81d97ed9-a57d-4597-a263-06144943f1bd)
 
 
 
