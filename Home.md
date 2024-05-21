@@ -64,6 +64,14 @@ Diagrama de Sequência Detalhado(Projeto)
 
 ![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/81d97ed9-a57d-4597-a263-06144943f1bd)
 
+# TG6
+
+Diagrama de Classe de Projeto
+
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/a8b74ef7-9ddb-411e-adac-85b09ae72145)
+
+
+
 
 
 
