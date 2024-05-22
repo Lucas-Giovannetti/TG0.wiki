@@ -68,8 +68,7 @@ Diagrama de Sequência Detalhado(Projeto)
 
 Diagrama de Classe de Projeto
 
-![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/a8b74ef7-9ddb-411e-adac-85b09ae72145)
-
+![image](https://github.com/Lucas-Giovannetti/TG0/assets/162384432/b639f293-3cd2-4419-a427-ac6d0f1aad17)
 
 
 
